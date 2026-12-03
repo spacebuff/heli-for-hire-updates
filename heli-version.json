@@ -1,0 +1,13 @@
+{
+ "build": 73,
+ "note": "Version 0.9 final: calmer VIP jobs, refuel away from base, B-17 and nav lights at the air show, better helicopter and plane sounds, smarter emergency units, cleaner roads and bridges, quarries stay dry",
+ "url": "https://spacebuff.itch.io/heli-for-hire",
+ "full": {
+  "file": "heli-for-hire.html",
+  "sha256": "d72e54b5c6c8f38989e430f547944dfb97947c404c636e7df6a18ad9bed70fd2"
+ },
+ "demo": {
+  "file": "heli-for-hire-demo.html",
+  "sha256": "523a54b3d26c4b6f0a596f2a88fca6d183fe4b2832631370294343c7dcb10e80"
+ }
+}
